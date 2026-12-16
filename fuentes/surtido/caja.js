@@ -150,7 +150,7 @@ function render() {
   $('lines').innerHTML=q.lines.map(l=>line(l,step!=='quote',q.limited)).join('');
   const btn = (action,text,css='primary')=>'<button class="'+css+'" data-action="'+action+'" data-id="'+(q.id||'')+'" '+(!q.amount?'disabled':'')+'>'+text+'</button>';
   const stages={
-    quote:['Tu cotización',btn('open','Iniciar compra en caja →'),'Solo en mostrador. El precio se fija al iniciar la compra.'],
+    quote:['Tu cotización',btn('open','Simular compra en caja →'),'Los útiles no se cobran. Usamos un catálogo de ejemplo o un archivo de Shopify, sin conexión en vivo. El centavo del video pagó solo las etiquetas.'],
     waiting:['CoDi pendiente',btn('confirm','Simular confirmación CoDi')+btn('cancel','Cancelar y editar','second'),'Sin confirmar, la entrega está bloqueada.'],
     ready:['CoDi simulado ✓',btn('release','Entregar '+q.units+(q.units===1?' pieza':' piezas')),'Verifica el paquete antes de entregarlo.'],
     delivered:['Entrega registrada',btn('again','Nueva lista →'),'Los pendientes siguen en Entregas.']

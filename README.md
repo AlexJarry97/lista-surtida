@@ -10,7 +10,7 @@ Abre la demo en una pestaña nueva o abre [`fuentes/surtido/index.html`](fuentes
 
 1. Pulsa **Probar con $100**. La lista de tercero de primaria da prioridad a los cuadernos. Dos cuadernos azules y dos lápices suman **$97.00**.
 2. Marca **Acepto el cambio** para permitir un cuaderno verde. El total baja a **$94.00** por las mismas cuatro piezas. Quedan $6.00. El ticket distingue los artículos que rebasan el presupuesto de las tijeras agotadas.
-3. Pulsa **Iniciar compra en caja**, **Simular confirmación CoDi** y **Entregar 4 piezas**. El inventario de práctica cambia al entregar. En **Entregas** puedes consultar el detalle y los pendientes.
+3. Pulsa **Simular compra en caja**, **Simular confirmación CoDi** y **Entregar 4 piezas**. El inventario de práctica cambia al entregar. En **Entregas** puedes consultar el detalle y los pendientes.
 4. Abre **Etiquetas con CoDi** para ensayar una operación aparte. Prueba un importe incorrecto, confirma el centavo simulado y repite el aviso. Debe seguir apareciendo una sola entrega.
 
 **La demo pública simula los cobros.** El video muestra la prueba real de mostrador por **$0.01 MXN** para la hoja de etiquetas LS01. Los $94 corresponden únicamente a la cotización de útiles. El PDF es público y se puede abrir directamente.
