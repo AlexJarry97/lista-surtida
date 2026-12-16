@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Lista Surtida · Papelería</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="estilo.css">
+<script defer src="catalogo.js"></script>
+<script defer src="presupuesto.js"></script>
+<script defer src="tienda.js"></script>
+<script defer src="caja.js"></script>
+</head>
+<body>
+<header><nav>
+<div class="logo"><svg width="42" height="42" viewBox="0 0 44 44" aria-hidden="true"><rect x="3" y="4" width="37" height="37" rx="11" fill="#ffcf48" transform="rotate(-8 22 22)"/><path d="m11 22 8 8 16-19" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/></svg>Lista Surtida</div>
+
+<button id="history">Entregas (0)</button>
+</nav></header>
+<main>
+<section class="hero">
+<div><strong>PAPELERÍA &nbsp; / &nbsp; PRÁCTICA SIN COBROS</strong>
+<h1>¿Para qué me alcanza?</h1>
+<p>Tu lista escolar, lo que ya tienes y lo que puedes comprar hoy.</p></div>
+<img alt="" src="papeleria.svg">
+</section>
+<div class="pasos"><button id="caso100" type="button">Probar con $100</button><button id="verTienda" type="button">Catálogo de Shopify</button><button id="verEtiquetas" type="button">Etiquetas con CoDi</button><a href="https://alexjarry97.github.io/lista-surtida/" rel="noreferrer noopener" target="_blank">Ver pago real ↗</a></div>
+<p id="guiaCaso" role="status" hidden></p>
+<dialog id="etiquetas">
+<button id="cerrarEtiquetas" type="button" class="cerrarLS">Cerrar ×</button>
+<strong>CAJA DE PRÁCTICA · SIN DINERO</strong>
+<h2>Ocho etiquetas escolares</h2>
+<p>Una hoja en PDF para tu material. En la prueba grabada se pagó un centavo por esta hoja. Los útiles del ejemplo de $100 se cotizan aparte.</p>
+<div class="lsFicha"><b>LS01</b> · 1 hoja <b>$0.01 MXN</b></div>
+<p id="respEtiquetas" role="status"></p>
+<div id="btnEtiquetas"></div>
+<small>La terminal de mostrador trabaja por separado. Aquí no modificamos el checkout ni los pedidos de Shopify.</small>
+</dialog>
+<p id="storage" hidden>El navegador bloqueó el guardado. Esta práctica se perderá al recargar.</p>
+<div class="desk">
+<section class="paper">
+<div class="grade"><label for="grade">Lista de primaria</label><select id="grade"></select></div>
+<div class="budget">
+  <label class="toggle" for="budget-on">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5l13-3v5M5 7h14q2 0 2 2v10q0 2-2 2H5q-2 0-2-2V7Z"/><path fill="white" d="M22 11h-5a3 3 0 0 0 0 6h5Z"/><circle cx="17" cy="14" r=".6"/></svg>
+    Ajustar a mi presupuesto
+    <input type="checkbox" id="budget-on" role="switch" aria-controls="budget-panel">
+  </label>
+  <div id="budget-panel" hidden>
+    <div class="budget-entry">
+      <label for="budget">¿Cuánto puedo gastar?</label>
+      <div class="money">$ <input id="budget" type="text" autocomplete="off" inputmode="decimal" placeholder="150.00" aria-describedby="budget-info budget-error"> MXN</div>
+    </div>
+    <p id="budget-error" role="alert" hidden>Usa hasta 9 cifras en pesos, sin separador de miles y con un máximo de dos decimales. Por ejemplo, 150.50.</p>
+    <p id="budget-info">Marca con una estrella lo más urgente. Primero se incluyen esas piezas y luego se cubren tantos artículos distintos como sea posible.</p>
+  </div>
+</div>
+<div class="labels"><span>Artículo y existencias</span><span>Ya tengo</span><span>Hoy</span></div>
+<div id="lines"></div>
+<p class="foot"><span id="origen">Catálogo de ejemplo</span> · Precios por pieza en MXN. Sin datos del alumnado.</p>
+</section>
+<aside id="ticket" tabindex="-1" aria-live="polite"></aside>
+</div>
+<a class="shortcut" href="#ticket" id="shortcut"></a>
+<div id="shopify"></div>
+<footer><span>Práctica sin cobros · Inventario local</span><button id="reset">Reiniciar práctica</button></footer>
+</main>
+<dialog id="book"><button id="close">Cerrar ×</button><h2>Entregas del turno</h2><div id="records"></div></dialog>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 365 160" fill="none" stroke="#152b58" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 122Q67 154 70 100C73 56 20 118 110 104T325 101" stroke-dasharray="5 7" stroke-width="2"/>
+<g transform="rotate(-18 100 83)">
+<rect x="79" y="15" width="37" height="133" rx="4" fill="#ffc83e"/>
+<path d="M80 25h15m-15 10h8m-8 10h8m-8 10h15m-15 10h8m-8 10h8m-8 10h15m-15 10h8m-8 10h8m-8 10h15m-15 10h8m-8 10h8" stroke-width="2"/>
+</g>
+<g transform="rotate(10 180 80)">
+<rect x="120" y="20" width="107" height="130" rx="8" fill="#213b77"/>
+<rect x="117" y="16" width="106" height="129" rx="7" fill="#fffdf2"/>
+<rect x="115" y="10" width="106" height="129" rx="7" fill="#fb816b"/>
+<rect x="138" y="28" width="65" height="34" rx="4" fill="#fffcf2"/>
+<path d="M148 40h45m-45 10h29M108 24h14m-14 16h14m-14 16h14m-14 16h14m-14 16h14m-14 16h14m-14 16h14"/>
+<path d="m178 84 5 11 12 1-9 9 3 12-11-6-12 6 3-12-9-9 12-1Z" fill="#ffdf64"/>
+</g>
+<g transform="rotate(32 260 82)">
+<path d="M249 112V16q0-6 6-6h12q6 0 6 6v96l-12 28Z" fill="#ffda4c"/>
+<path d="M249 28V16q0-6 6-6h12q6 0 6 6v12Z" fill="#ff9ec1"/>
+<path d="M249 28h24v12h-24Z" fill="#fff"/>
+<path d="m249 112 6-5 6 5 6-5 6 5-12 28Z" fill="#ffe5b7"/>
+<path d="M255 107V41m12 66V41m-10 88h8l-4 11Z" fill="#152b58"/>
+</g>
+<path d="m34 28 5 14 14 5-14 4-5 15-4-15-15-4 15-5ZM319 86l5 12 12 5-12 5-5 12-5-12-12-5 12-5Z" fill="#ffdc53"/>
+<path d="m315 58 10-8m-3 20 16-1M59 87l7-3"/>
+</svg>

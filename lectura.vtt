@@ -1,0 +1,117 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:02.866
+En la papelería de la esquina, a Lupe
+
+00:00:02.866 --> 00:00:05.640
+le hacen una pregunta que se repite
+cada agosto.
+
+00:00:08.250 --> 00:00:12.210
+Traigo cien pesos y mañana empiezan las
+clases. ¿Para qué me alcanza?
+
+00:00:15.280 --> 00:00:17.779
+Con Lista Surtida, la familia elige qué
+urge.
+
+00:00:17.779 --> 00:00:20.590
+Lupe ve qué tiene y qué puede entregar
+hoy.
+
+00:00:22.250 --> 00:00:24.500
+Importa precios y existencias desde un
+archivo
+
+00:00:24.500 --> 00:00:26.750
+de Shopify. Aquí usamos datos de
+ejemplo.
+
+00:00:28.260 --> 00:00:31.919
+Piden tres cuadernos azules. Hay dos.
+¿Le sirve uno verde?
+
+00:00:31.919 --> 00:00:34.480
+La familia decide si acepta el cambio.
+
+00:00:35.200 --> 00:00:37.402
+Ponen el límite de cien pesos y le
+
+00:00:37.402 --> 00:00:39.880
+dan prioridad a los cuadernos. Mira lo
+que cambia.
+
+00:00:42.100 --> 00:00:45.689
+Alcanza para uno azul, uno verde y dos
+lápices.
+
+00:00:45.689 --> 00:00:48.480
+Son noventa y cuatro pesos. Sobran
+seis.
+
+00:00:48.970 --> 00:00:51.020
+Un cuaderno queda para después.
+
+00:00:51.020 --> 00:00:53.890
+Las tijeras están agotadas. Ninguno se
+cobra.
+
+00:00:55.300 --> 00:00:58.075
+Lupe entrega cuatro piezas. La práctica
+guarda lo
+
+00:00:58.075 --> 00:01:00.850
+pendiente sin pedir el nombre de ningún
+estudiante.
+
+00:01:02.520 --> 00:01:05.925
+¿Y cómo compruebas el pago? Vamos a
+probar la caja
+
+00:01:05.925 --> 00:01:09.670
+presencial con algo que sí podemos
+entregarte. Ocho etiquetas para
+imprimir.
+
+00:01:10.170 --> 00:01:12.809
+Esta compra es real. Por una hoja de
+etiquetas,
+
+00:01:12.809 --> 00:01:16.620
+la caja solicita un cobro de un centavo
+con la API de pey.
+
+00:01:17.500 --> 00:01:20.344
+El código CoDi solo aparece en la
+pantalla privada.
+
+00:01:20.344 --> 00:01:23.820
+La persona que compra lo escanea y
+autoriza en su banco.
+
+00:01:25.400 --> 00:01:28.676
+La caja espera. En Amazon Web Services,
+el sistema consulta
+
+00:01:28.676 --> 00:01:32.280
+a pey y comprueba que el pedido y el
+importe coincidan.
+
+00:01:34.350 --> 00:01:38.380
+Pago confirmado. La caja habilita el
+archivo y registra la entrega.
+
+00:01:40.300 --> 00:01:43.370
+Consultamos otra vez. Sigue siendo una
+sola entrega.
+
+00:01:44.550 --> 00:01:48.470
+Estas son las etiquetas. Puedes probar
+todo el recorrido sin pagar.
+
+00:01:50.370 --> 00:01:52.787
+Lista Surtida. Para que el dinero de
+
+00:01:52.787 --> 00:01:55.550
+hoy alcance primero para lo que
+necesitas mañana.

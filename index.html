@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es-MX"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Con cien pesos, ¿qué útiles alcanzan para mañana? Conoce la historia de Lupe y mira una venta de etiquetas con CoDi y la API de pey.">
+<title>Lista Surtida · La papelería de Lupe</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f9f8ef;color:#122f59;font:17px/1.52 system-ui,sans-serif}a{color:#123bab;text-underline-offset:4px}header,main,footer{width:min(1170px,92%);margin:auto}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:23px 0}header{border-bottom:2px solid #152e56;font-weight:850;letter-spacing:-.8px;font-size:1.44rem}header span{display:flex;align-items:center;gap:10px}i{background:#ffcf48;border-radius:9px;transform:rotate(-8deg);display:inline-grid;width:35px;height:35px;place-items:center;font-style:normal}header a,button{font-size:1rem;letter-spacing:0}h1{font-size:clamp(2.65rem,4.25vw,3.8rem);letter-spacing:-.058em;line-height:1.01;margin:20px 0}h2{font-size:1.35rem;line-height:1.2;letter-spacing:-.035em;margin:8px 0}p{margin:12px 0 20px;text-wrap:pretty}small{font-weight:800;letter-spacing:.11em;font-size:.76rem}section{display:grid;grid-template-columns:1fr 1.85fr;gap:3.5%;align-items:center;padding:40px 0 26px}figure{margin:0;min-width:0}video{display:block;width:100%;aspect-ratio:16/9;background:#122f59;border:2px solid #122f59;border-radius:17px;box-shadow:5px 6px 0 #ffcf48}figcaption{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:20px;justify-content:space-between;font-size:.94rem}
+button,.cta{background:#153dc2;color:#fff;padding:12px 18px;display:inline-block;text-decoration:none;border-radius:10px;cursor:pointer;border:0;font-weight:800}button{background:#b6efde;color:#122f59}button:hover,.cta:hover{background:#122f59;color:white}
+article{display:grid;grid-template-columns:1fr 1fr;gap:30px;padding:28px 0;border-top:1px dashed #76849c}article div{padding:0 1rem 0 0}article p{margin:8px 0 10px}article strong{color:#125642}footer{border-top:1px solid #abb5c6;font-size:.94rem}footer a{font-weight:700}details{padding:16px 0 24px}summary{font-weight:700;cursor:pointer}a:focus-visible,button:focus-visible,summary:focus-visible{outline:4px solid #d06815;outline-offset:3px}
+@media(max-width:850px){header{font-size:1.18rem;padding:16px 0}header a{font-size:.91rem}section,article{display:flex;flex-direction:column;align-items:stretch;gap:20px;padding:21px 0}h1{font-size:2.25rem;margin:9px 0 14px}section p{margin:8px 0 14px}article div{padding:0}figure{order:-1}body{font-size:16px}button{font-size:.9rem}footer{align-items:start}video{box-shadow:3px 4px #ffcf48}}
+</style></head>
+<body>
+<header><span><i aria-hidden="true">✓</i>Lista Surtida</span><a href="https://fu4qgs0gbi.execute-api.us-east-2.amazonaws.com/">Abrir la papelería ↗</a></header>
+<main>
+<section><div><small>PAPELERÍA &nbsp; / &nbsp; REGRESO A CLASES</small>
+<h1>Traigo $100.<br>¿Para qué me alcanza?</h1>
+<p>La familia elige lo que urge para mañana. Lupe revisa su catálogo de Shopify y les muestra qué pueden llevar hoy y qué queda pendiente.</p>
+<a class="cta" href="https://fu4qgs0gbi.execute-api.us-east-2.amazonaws.com/">Probar sin pagar →</a></div>
+<figure><video controls playsinline preload="metadata" poster="portada.jpg" aria-label="Lista Surtida, demostración de un minuto y cincuenta y ocho segundos">
+<source src="lista-surtida.mp4" type="video/mp4">
+<track label="Español" srclang="es" kind="captions" src="lectura.vtt">
+</video><figcaption><button type="button" id="salto">▶ &nbsp; Ver el cobro real desde 1:10</button><a href="lista-surtida.mp4">Abrir el video en MP4</a></figcaption></figure></section>
+<article><div><small>01 &nbsp; / &nbsp; COTIZACIÓN SIMULADA</small><h2>Cuatro útiles por $94</h2><p>Pulsa «Probar con $100» y acepta el cuaderno verde. Los dos cuadernos y los dos lápices pasan de $97 a $94. <strong>Te quedan $6.</strong> La lista separa lo que no alcanzó de lo que se agotó.</p></div>
+<div><small>02 &nbsp; / &nbsp; COMPRA REAL EN MOSTRADOR</small><h2>Ocho etiquetas por $0.01 MXN</h2><p>El centavo pagó una hoja de etiquetas en una venta aparte. El QR se mostró en privado. La caja verificó el pago CoDi con la API de pey y registró una sola entrega, incluso al volver a consultar.</p><a href="etiquetas.pdf">Descarga la hoja de muestra gratis (PDF)</a></div></article>
+<details><summary>¿Cómo se conecta Shopify y qué puedo probar?</summary>
+<p>En «Catálogo de Shopify», descarga el CSV de ejemplo y vuelve a cargarlo. Modifica el precio de un cuaderno en el archivo para ver cómo cambia el presupuesto. La página trabaja con ocho variantes de una sola sucursal en pesos. El catálogo se queda en la pestaña.</p>
+<p>La app privada tiene una versión activa en Dev Dashboard con permisos de lectura de productos e inventario. La validación del conector en una tienda instalada queda pendiente. El pago presencial es independiente de los pedidos y del checkout de Shopify.</p>
+<p>En «Etiquetas con CoDi», prueba una confirmación con importe incorrecto y luego una válida. La práctica del navegador no mueve dinero. El video muestra la prueba real del mostrador en AWS con API Gateway, Lambda en Python y DynamoDB. La infraestructura se define con AWS CDK.</p></details>
+</main>
+<footer><span>Lista Surtida · Hackatón México 2026</span><a href="https://github.com/AlexJarry97/lista-surtida">Código y pruebas en GitHub ↗</a></footer>
+<script>const v=document.querySelector('video');document.getElementById('salto').onclick=()=>{v.currentTime=70;v.focus();v.play().catch(()=>{v.controls=true})}</script>
+</body></html>
